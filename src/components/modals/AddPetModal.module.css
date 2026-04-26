@@ -1,0 +1,10 @@
+.iconPicker { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.iconOpt {
+  font-size: 28px; cursor: pointer;
+  padding: 8px; border-radius: 8px;
+  border: 2px solid var(--border);
+  transition: all 0.15s;
+}
+.iconOpt:hover { border-color: var(--teal); }
+.selected { border-color: var(--teal) !important; background: var(--teal-light); }

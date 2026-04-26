@@ -1,0 +1,54 @@
+.searchWrap { margin-bottom: 20px; position: relative; }
+.searchIcon {
+  position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
+  font-size: 16px; pointer-events: none; opacity: 0.5;
+}
+.searchInput {
+  width: 100%; padding: 12px 16px 12px 42px;
+  border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+  font-family: 'DM Sans', sans-serif; font-size: 15px; color: var(--navy);
+  background: white; outline: none; transition: all 0.2s;
+}
+:global(body.dark-mode) .searchInput { background: var(--dm-surface); border-color: var(--dm-border); color: var(--dm-text); }
+.searchInput:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(0,180,160,0.1); }
+.searchInput::placeholder { color: var(--slate); opacity: 0.7; }
+
+.grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+
+.card {
+  background: white; border-radius: var(--radius);
+  border: 1.5px solid var(--border); padding: 24px 20px;
+  cursor: pointer; transition: all 0.25s;
+  position: relative; overflow: hidden;
+}
+.card::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 4px;
+  background: var(--teal);
+}
+.card:hover { border-color: var(--teal); transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+:global(body.dark-mode) .card { background: var(--dm-surface); border-color: var(--dm-border); color: var(--dm-text); }
+
+.cardDashed {
+  background: var(--mist); border-radius: var(--radius);
+  border: 1.5px dashed var(--border); padding: 24px 20px;
+  cursor: default;
+}
+:global(body.dark-mode) .cardDashed { background: var(--dm-surface2); border-color: var(--dm-border); }
+
+.icon  { font-size: 36px; margin-bottom: 14px; }
+.name  { font-family: 'Syne', sans-serif; font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+.desc  { font-size: 13px; color: var(--slate); line-height: 1.6; margin-bottom: 14px; }
+.tags  { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+.srvTag {
+  background: var(--mist); border-radius: 6px;
+  padding: 4px 8px; font-size: 11px; color: var(--slate); font-weight: 500;
+}
+:global(body.dark-mode) .srvTag { background: var(--dm-surface2); color: var(--dm-subtext); }
+.price { font-family: 'Syne', sans-serif; font-size: 14px; font-weight: 700; color: var(--teal); }
+
+.noResults { text-align: center; padding: 60px 24px; color: var(--slate); }
+.noResultsIcon { font-size: 48px; margin-bottom: 12px; }
+
+@media (max-width: 1024px) { .grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 768px)  { .grid { grid-template-columns: 1fr; } }

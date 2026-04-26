@@ -1,0 +1,42 @@
+export const INITIAL_NOTIFICATIONS = [
+  {
+    id: 1,
+    icon: '📅',
+    title: 'Recordatorio de cita — Max',
+    body: 'Mañana a las 09:00 tienes cita con el Dr. Andrés Pérez para la vacuna antirrábica de Max.',
+    time: 'Hace 10 minutos',
+    unread: true,
+  },
+  {
+    id: 2,
+    icon: '💊',
+    title: 'Vacuna próxima a vencer — Luna',
+    body: 'La vacuna de Parvovirus de Luna vence en 15 días. Agenda su cita lo antes posible.',
+    time: 'Hace 2 horas',
+    unread: true,
+  },
+  {
+    id: 3,
+    icon: '✅',
+    title: 'Pago confirmado',
+    body: 'Tu pago de $45.000 por la peluquería de Luna fue procesado exitosamente.',
+    time: 'Hace 3 horas',
+    unread: true,
+  },
+  {
+    id: 4,
+    icon: '📋',
+    title: 'Historial actualizado — Max',
+    body: 'El Dr. Pérez actualizó el historial clínico de Max con los resultados del laboratorio.',
+    time: 'Ayer, 15:30',
+    unread: false,
+  },
+  {
+    id: 5,
+    icon: '⭐',
+    title: '¿Cómo fue tu experiencia?',
+    body: 'Califica tu cita del 15 de abril con el Dr. Pérez. Tu opinión mejora el servicio.',
+    time: 'Hace 6 días',
+    unread: false,
+  },
+];

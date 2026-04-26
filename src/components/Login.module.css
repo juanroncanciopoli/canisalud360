@@ -1,0 +1,52 @@
+.wrapper {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f4f7f9 0%, #e0f7f5 100%);
+  padding: 24px;
+}
+
+.card {
+  background: white; border-radius: 24px;
+  padding: 48px 40px; width: 100%; max-width: 420px;
+  box-shadow: var(--shadow-lg);
+}
+
+.header { text-align: center; margin-bottom: 36px; }
+
+.logo {
+  font-family: 'Syne', sans-serif; font-size: 26px; font-weight: 800;
+  color: var(--navy);
+}
+.logo span { color: var(--teal); }
+
+.sub { color: var(--slate); font-size: 14px; margin-top: 8px; }
+
+.profileLabel {
+  font-size: 13px; color: var(--slate); margin-bottom: 12px; font-weight: 600;
+}
+
+.profileSelector {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 12px; margin-bottom: 28px;
+}
+
+.profileBtn {
+  padding: 14px 12px; border-radius: var(--radius-sm);
+  border: 2px solid var(--border);
+  background: var(--mist); cursor: pointer;
+  text-align: center; transition: all 0.2s;
+}
+.profileBtn.selected { border-color: var(--teal); background: var(--teal-light); }
+
+.pIcon { font-size: 24px; margin-bottom: 6px; }
+.pLabel { font-size: 12px; font-weight: 600; color: var(--navy); }
+
+.hint {
+  background: var(--teal-light); border-radius: var(--radius-sm);
+  padding: 10px 14px; font-size: 12px; color: var(--slate);
+  margin-bottom: 18px; line-height: 1.5;
+}
+
+.footer {
+  text-align: center; margin-top: 20px; font-size: 13px; color: var(--slate);
+}

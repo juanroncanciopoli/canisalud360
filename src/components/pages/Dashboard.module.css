@@ -1,0 +1,96 @@
+.banner {
+  background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+  border-radius: var(--radius); padding: 28px 32px;
+  color: white; margin-bottom: 28px;
+  display: flex; align-items: center; justify-content: space-between;
+  overflow: hidden; position: relative;
+}
+.banner::after {
+  content: '🐾'; position: absolute; right: 32px;
+  font-size: 80px; opacity: 0.15; top: 50%; transform: translateY(-50%);
+  pointer-events: none;
+}
+.greeting { font-size: 14px; opacity: 0.8; margin-bottom: 6px; }
+.name { font-family: 'Syne', sans-serif; font-size: 26px; font-weight: 800; }
+.bannerSub { font-size: 14px; opacity: 0.75; margin-top: 4px; }
+
+/* Stats */
+.statsGrid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 16px; margin-bottom: 28px;
+}
+.statCard {
+  background: white; border-radius: var(--radius);
+  padding: 20px 22px; border: 1px solid var(--border);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.statCard:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+:global(body.dark-mode) .statCard { background: var(--dm-surface); border-color: var(--dm-border); }
+
+.statIcon {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; margin-bottom: 14px;
+}
+.iconTeal  { background: var(--teal-light); }
+.iconAmber { background: var(--amber-light); }
+.iconBlue  { background: #EEF2FF; }
+.iconGreen { background: #E8F5E9; }
+
+.statValue {
+  font-family: 'Syne', sans-serif; font-size: 28px; font-weight: 800; color: var(--navy);
+}
+:global(body.dark-mode) .statValue { color: var(--dm-text); }
+.statLabel { font-size: 13px; color: var(--slate); margin-top: 2px; }
+
+/* Layout */
+.threeCol {
+  display: grid; grid-template-columns: 2fr 1fr;
+  gap: 20px; margin-bottom: 24px;
+}
+
+/* Appointments */
+.apptList { display: flex; flex-direction: column; gap: 12px; }
+.apptItem {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px; border-radius: var(--radius-sm);
+  background: var(--mist); transition: background 0.2s; cursor: pointer;
+}
+.apptItem:hover { background: var(--teal-light); }
+:global(body.dark-mode) .apptItem { background: var(--dm-surface2); }
+:global(body.dark-mode) .apptItem:hover { background: rgba(0,180,160,0.15); }
+.dimmed { opacity: 0.5; }
+
+.apptTime {
+  width: 50px; text-align: center;
+  font-family: 'Syne', sans-serif; font-size: 13px; font-weight: 700; color: var(--teal);
+}
+.apptDot { width: 8px; height: 8px; border-radius: 50%; background: var(--border); flex-shrink: 0; }
+.tealDot  { background: var(--teal); }
+.amberDot { background: var(--amber); }
+
+.apptInfo { flex: 1; }
+.apptName    { font-size: 14px; font-weight: 600; }
+.apptService { font-size: 12px; color: var(--slate); }
+
+/* Pets */
+.petCard {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px; border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  transition: border-color 0.2s, box-shadow 0.2s; cursor: pointer;
+}
+.petCard:hover { border-color: var(--teal); box-shadow: var(--shadow); }
+:global(body.dark-mode) .petCard { border-color: var(--dm-border); background: var(--dm-surface); }
+
+.petAvatar {
+  width: 52px; height: 52px; border-radius: 14px;
+  background: linear-gradient(135deg, #00B4A0, #008C7C);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26px; flex-shrink: 0;
+}
+.petName  { font-family: 'Syne', sans-serif; font-size: 15px; font-weight: 700; }
+.petBreed { font-size: 13px; color: var(--slate); }
+
+@media (max-width: 1024px) { .statsGrid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 768px)  { .threeCol { grid-template-columns: 1fr; } }

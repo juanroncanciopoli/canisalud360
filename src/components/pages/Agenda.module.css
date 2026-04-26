@@ -1,0 +1,53 @@
+.calNav {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
+}
+.calBtn {
+  width: 36px; height: 36px; border-radius: 8px;
+  background: white; border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; font-size: 16px; transition: all 0.2s;
+}
+.calBtn:hover { background: var(--teal); color: white; border-color: var(--teal); }
+:global(body.dark-mode) .calBtn { background: var(--dm-surface); border-color: var(--dm-border); color: var(--dm-text); }
+
+.monthLabel { font-family: 'Syne', sans-serif; font-size: 18px; font-weight: 700; flex: 1; }
+
+.weekGrid { display: grid; grid-template-columns: repeat(7,1fr); gap: 8px; margin-bottom: 24px; }
+
+.weekDay {
+  background: white; border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 14px 10px;
+  text-align: center; cursor: pointer; transition: all 0.2s;
+}
+.weekDay:hover { border-color: var(--teal); background: var(--teal-light); }
+.today  { border-color: var(--teal); }
+.selected { background: var(--teal) !important; border-color: var(--teal); color: white; }
+:global(body.dark-mode) .weekDay { background: var(--dm-surface); border-color: var(--dm-border); color: var(--dm-text); }
+:global(body.dark-mode) .selected { background: var(--teal) !important; color: white; }
+
+.dayName { font-size: 11px; font-weight: 600; color: var(--slate); margin-bottom: 4px; text-transform: uppercase; }
+.selected .dayName { color: rgba(255,255,255,0.8); }
+.dayNum  { font-family: 'Syne', sans-serif; font-size: 20px; font-weight: 700; }
+
+.slots { display: flex; flex-direction: column; gap: 10px; }
+
+.slot {
+  display: flex; align-items: center; gap: 16px;
+  padding: 16px 18px; border-radius: var(--radius-sm);
+  background: white; border: 1px solid var(--border);
+  cursor: pointer; transition: all 0.2s;
+}
+.slot:hover { border-color: var(--teal); box-shadow: var(--shadow); }
+:global(body.dark-mode) .slot { background: var(--dm-surface); border-color: var(--dm-border); }
+.booked { }
+.available { opacity: 0.7; }
+.available:hover { opacity: 1; }
+
+.slotTime { width: 60px; font-family: 'Syne', sans-serif; font-size: 13px; font-weight: 700; color: var(--teal); flex-shrink: 0; }
+.divider  { width: 1px; height: 36px; background: var(--border); flex-shrink: 0; }
+.slotInfo { flex: 1; }
+.slotTitle { font-size: 14px; font-weight: 600; }
+.slotSub   { font-size: 12px; color: var(--slate); }
+
+.empty { text-align: center; padding: 40px 24px; color: var(--slate); }
+.emptyIcon { font-size: 40px; margin-bottom: 12px; }
