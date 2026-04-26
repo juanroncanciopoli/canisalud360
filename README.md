@@ -19,7 +19,7 @@ Soporta dos perfiles de usuario:
 - **Dueño de canino (owner):** Gestiona sus mascotas y agenda citas
 - **Veterinario / Zootecnista (vet):** Atiende clientes y registra historiales
 
-> La aplicación corre completamente con datos mock — no requiere backend.
+> La aplicación corre completamente con datos mock — no requiere backend. (Por ahora)
 
 ---
 
@@ -32,7 +32,7 @@ Soporta dos perfiles de usuario:
 | CSS Modules | — |
 | JavaScript (JSX) | ES2022 |
 
-Sin librerías externas de UI. Estilos propios con CSS Modules y variables CSS globales.
+Usamos estilos propios con CSS Modules y variables CSS globales.
 
 ---
 
@@ -69,7 +69,7 @@ npm run preview
 
 ## Usuarios de prueba
 
-La autenticación es simulada. Puedes ingresar con cualquiera de estas cuentas:
+La autenticación es simulada. Podemos ingresar con cualquiera de estas cuentas:
 
 | Email | Contraseña | Perfil |
 |---|---|---|
@@ -78,7 +78,7 @@ La autenticación es simulada. Puedes ingresar con cualquiera de estas cuentas:
 | `dr.perez@demo.co` | `demo123` | Veterinario |
 | `sandra@demo.co` | `demo123` | Veterinario |
 
-También puedes ingresar con cualquier email y contraseña — el sistema creará una sesión usando el email como nombre de usuario.
+También podemos ingresar con cualquier email y contraseña, se creará una sesión con la data ingresada.
 
 ---
 
@@ -138,27 +138,4 @@ El estado se maneja con `useReducer` + `Context` en [AppContext.jsx](src/context
 
 ---
 
-## Diseño y responsividad
 
-- **Desktop (1024px+):** Sidebar fijo de 240px + contenido principal
-- **Móvil (< 768px):** Layout full-width con navegación inferior
-
-**Paleta de colores principal:**
-
-| Token | Color |
-|---|---|
-| `--primary` | Teal `#00B4A0` |
-| `--secondary` | Amber `#F5A623` |
-| `--error` | Coral `#F05A5A` |
-| `--bg-dark` | Navy `#1A2B3C` |
-| `--bg-light` | Mist `#F4F7F9` |
-
----
-
-## Próximos pasos sugeridos
-
-- Integración con backend (API REST o GraphQL)
-- Autenticación real (JWT / OAuth)
-- Persistencia de datos (base de datos)
-- Notificaciones push
-- Módulo de pagos en línea
